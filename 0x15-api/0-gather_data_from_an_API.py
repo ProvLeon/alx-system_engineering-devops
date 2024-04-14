@@ -4,6 +4,8 @@ import requests
 import sys
 
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     url = 'https://jsonplaceholder.typicode.com/'
 
